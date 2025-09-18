@@ -1,0 +1,38 @@
+body {
+  background: rgb(255, 255, 255);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+form {
+  background: grey;
+  padding: 15px 25px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  max-height: 800px;
+}
+
+h2 {
+  text-align: center;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin: 5px 5px;
+}
+
+form {
+  border: 2px solid #090909;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+#submitbtn{
+  background-color: bisque;
+}

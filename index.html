@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms Practice Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="formFeedback"></div>
+    <form id="surveyForm" id="surveyform">
+      <h2>Survey Forms</h2>
+      <input id="name" type="text" name=" name" placeholder="your name" /><br />
+      <input
+        id="email"
+        type="email"
+        name="email"
+        placeholder="your email"
+      /><br />
+      <textarea
+        name="Additional Comments"
+        placeholder="Your Comments"
+      ></textarea>
+
+      <label for="myDropdown">How satisfied are you with our service?:</label>
+      <select id="Satisfaction" name="myDropdown">
+        <option value="option1">Very Satisfied</option>
+        <option value="option2">Satisfied</option>
+        <option value="option3">Neutral</option>
+        <option value="option3">Dissatisfied</option>
+        <option value="option3">Very Dissatisfied</option>
+      </select>
+      <p>Would you recommend us to a friend?</p>
+      <input type="radio" id="html" />
+      <label for="html">Yes</label><br />
+      <input type="radio" id="yes" />
+      <label for="no">No</label><br />
+      <button id="submitbtn" type="submit">Submit</button>
+      <div id="results"></div>
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>
